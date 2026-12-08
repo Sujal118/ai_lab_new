@@ -1,0 +1,4 @@
+Initial  # Section header: initial candidate network path
+Route 0 1 3 4 6 8 9 | cost 19 delay 15  # Initial path from router 0 to 9: Route 0 1 3 4 6 8 9 | total cost=19, total delay=15
+Best found  # Section header: best found candidate network path
+Route 0 2 4 5 7 9 | cost 14 delay 10  # Best found path from router 0 to 9: Route 0 2 4 5 7 9 | total cost=14, total delay=10

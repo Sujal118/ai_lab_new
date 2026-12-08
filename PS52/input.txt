@@ -1,0 +1,5 @@
+20 custom  # 20 ACO iterations in 'custom' scenario mode (4x4 warehouse grid from top-left cell 0 to bottom-right cell 15)
+0 0 0 0  # Grid row 0 (cells 0..3): 0=free cell, 1=blocked obstacle
+0 1 1 0  # Grid row 1 (cells 4..7): 0=free cell, 1=blocked obstacle
+0 1 0 0  # Grid row 2 (cells 8..11): 0=free cell, 1=blocked obstacle
+0 0 0 0  # Grid row 3 (cells 12..15): 0=free cell, 1=blocked obstacle

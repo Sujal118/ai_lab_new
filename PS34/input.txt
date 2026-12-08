@@ -1,0 +1,2 @@
+20 custom  # 20 GA generations in 'custom' scenario mode (wireless sensor placement on 9x9 grid)
+3 5  # Sensing radius = 3 grid units, Communication radius = 5 grid units

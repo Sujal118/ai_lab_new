@@ -1,0 +1,7 @@
+Subject 0 slot 1  # ACO timetable assignment: Subject 0 scheduled in Exam Slot 1
+Subject 1 slot 3  # ACO timetable assignment: Subject 1 scheduled in Exam Slot 3
+Subject 2 slot 2  # ACO timetable assignment: Subject 2 scheduled in Exam Slot 2
+Subject 3 slot 1  # ACO timetable assignment: Subject 3 scheduled in Exam Slot 1
+Subject 4 slot 3  # ACO timetable assignment: Subject 4 scheduled in Exam Slot 3
+Subject 5 slot 2  # ACO timetable assignment: Subject 5 scheduled in Exam Slot 2
+Conflicts 0  # Total shared-student exam conflicts = 0 (conflict-free schedule)

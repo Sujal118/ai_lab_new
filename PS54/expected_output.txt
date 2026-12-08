@@ -1,0 +1,7 @@
+Pipe 0-1 cost 3  # Selected pipeline link 0-1 with installation cost 3
+Pipe 1-2 cost 1  # Selected pipeline link 1-2 with installation cost 1
+Pipe 2-4 cost 1  # Selected pipeline link 2-4 with installation cost 1
+Pipe 4-3 cost 2  # Selected pipeline link 4-3 with installation cost 2
+Pipe 4-6 cost 2  # Selected pipeline link 4-6 with installation cost 2
+Pipe 6-5 cost 3  # Selected pipeline link 6-5 with installation cost 3
+Installation cost 12  # Total minimum installation cost of the spanning pipeline network = 12

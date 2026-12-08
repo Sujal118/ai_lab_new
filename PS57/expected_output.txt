@@ -1,0 +1,1 @@
+Tower sites 3 9 15 | cost 10 coverage 95.0%  # ACO-selected telecom tower sites (3, 9, 15), total installation cost = 10, corridor coverage = 95.0% (19/20 cells)

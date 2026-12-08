@@ -1,0 +1,2 @@
+Job order 0 1 4 3 2 6 5 8 9 7  # Optimal dependency-valid job execution sequence found by ACO across 10 jobs
+Makespan 28  # Minimum total production completion time (makespan) = 28 time units

@@ -1,0 +1,2 @@
+Initial best: 18.95 degrees | 4.9992 kWh  # Best tilt angle and estimated solar energy output found in initial PSO swarm
+Optimized tilt: 20.00 degrees | 5.0000 kWh  # Final PSO-optimized panel tilt angle (matching 20° zenith) and maximum energy output (5.0000 kWh)

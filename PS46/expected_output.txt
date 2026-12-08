@@ -1,0 +1,24 @@
+Initial  # Section header: initial multi-level thresholding result
+Thresholds 62 117 variance 7286.31  # Initial Otsu thresholds T1=62, T2=117 | between-class variance=7286.31
+Original  # Sub-header: 4x4 original image matrix
+  8  10  12  18  # Original grayscale pixel intensities for row 0
+  9  20  87  94  # Original grayscale pixel intensities for row 1
+ 91  99 106 205  # Original grayscale pixel intensities for row 2
+210 219 227 235  # Original grayscale pixel intensities for row 3
+Segmented  # Sub-header: 4x4 segmented image matrix
+  0   0   0   0  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 0
+  0   0   1   1  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 1
+  1   1   1   2  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 2
+  2   2   2   2  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 3
+Best found  # Section header: best found multi-level thresholding result
+Thresholds 62 117 variance 7286.31  # Best found Otsu thresholds T1=62, T2=117 | between-class variance=7286.31
+Original  # Sub-header: 4x4 original image matrix
+  8  10  12  18  # Original grayscale pixel intensities for row 0
+  9  20  87  94  # Original grayscale pixel intensities for row 1
+ 91  99 106 205  # Original grayscale pixel intensities for row 2
+210 219 227 235  # Original grayscale pixel intensities for row 3
+Segmented  # Sub-header: 4x4 segmented image matrix
+  0   0   0   0  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 0
+  0   0   1   1  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 1
+  1   1   1   2  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 2
+  2   2   2   2  # Segmented class labels (0: <T1, 1: T1..T2, 2: >=T2) for row 3

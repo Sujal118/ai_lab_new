@@ -1,0 +1,7 @@
+  1 distance 41 #########################################  # ACO iteration 1 convergence log: best tour distance = 41
+  6 distance 40 ########################################  # ACO iteration 6 convergence log: best tour distance = 40
+ 11 distance 35 ###################################  # ACO iteration 11 convergence log: best tour distance = 35
+ 16 distance 35 ###################################  # ACO iteration 16 convergence log: best tour distance = 35
+ 20 distance 35 ###################################  # ACO iteration 20 convergence log: best tour distance = 35
+Route 0 9 1 10 2 3 4 5 6 7 8 0  # Best closed delivery tour found by ACO starting and returning to warehouse 0
+Distance 35  # Minimum total tour distance = 35

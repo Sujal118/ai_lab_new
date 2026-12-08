@@ -1,0 +1,3 @@
+Route 0 1 2 4 6  # Feasible energy-constrained EV route found by ACO from origin (0) to destination (6)
+Distance 7  # Total route distance / energy consumed = 7 units
+Recharge at 2 4  # Charging stations visited along the route to replenish battery (nodes 2 and 4)

@@ -1,0 +1,6 @@
+Route 0 1 2 3 7 11 15  # Collision-free cell index path found by ACO from start (cell 0) to goal (cell 15)
+Distance 6  # Shortest path length = 6 steps
+S***  # Solved 4x4 warehouse grid row 0 ('S'=start, '*'=path, '1'=obstacle, 'G'=goal)
+011*  # Solved 4x4 warehouse grid row 1 ('S'=start, '*'=path, '1'=obstacle, 'G'=goal)
+010*  # Solved 4x4 warehouse grid row 2 ('S'=start, '*'=path, '1'=obstacle, 'G'=goal)
+000G  # Solved 4x4 warehouse grid row 3 ('S'=start, '*'=path, '1'=obstacle, 'G'=goal)

@@ -1,0 +1,24 @@
+Initial  # Section header: initial 10-EV fleet routing plan
+EV 0: depot 13 22 5 depot | energy 34  # Initial route for EV 0: depot -> 13 -> 22 -> 5 -> depot | total energy used = 34/85
+EV 1: depot 14 19 7 depot | energy 54  # Initial route for EV 1: depot -> 14 -> 19 -> 7 -> depot | total energy used = 54/85
+EV 2: depot 15 30 1 depot | energy 41  # Initial route for EV 2: depot -> 15 -> 30 -> 1 -> depot | total energy used = 41/85
+EV 3: depot 20 11 9 depot | energy 47  # Initial route for EV 3: depot -> 20 -> 11 -> 9 -> depot | total energy used = 47/85
+EV 4: depot 16 23 25 depot | energy 66  # Initial route for EV 4: depot -> 16 -> 23 -> 25 -> depot | total energy used = 66/85
+EV 5: depot 26 2 10 depot | energy 33  # Initial route for EV 5: depot -> 26 -> 2 -> 10 -> depot | total energy used = 33/85
+EV 6: depot 6 28 4 depot | energy 39  # Initial route for EV 6: depot -> 6 -> 28 -> 4 -> depot | total energy used = 39/85
+EV 7: depot 21 3 17 depot | energy 52  # Initial route for EV 7: depot -> 21 -> 3 -> 17 -> depot | total energy used = 52/85
+EV 8: depot 18 27 12 depot | energy 59  # Initial route for EV 8: depot -> 18 -> 27 -> 12 -> depot | total energy used = 59/85
+EV 9: depot 29 24 8 depot | energy 37  # Initial route for EV 9: depot -> 29 -> 24 -> 8 -> depot | total energy used = 37/85
+Fleet energy 462 battery excess 0  # Initial fleet summary: total energy across all 10 EVs = 462, battery limit excess = 0
+Best found  # Section header: best found 10-EV fleet routing plan
+EV 0: depot 13 20 12 depot | energy 34  # Best found route for EV 0: depot -> 13 -> 20 -> 12 -> depot | total energy used = 34/85
+EV 1: depot 8 5 27 depot | energy 37  # Best found route for EV 1: depot -> 8 -> 5 -> 27 -> depot | total energy used = 37/85
+EV 2: depot 18 9 2 depot | energy 50  # Best found route for EV 2: depot -> 18 -> 9 -> 2 -> depot | total energy used = 50/85
+EV 3: depot 15 7 3 depot | energy 43  # Best found route for EV 3: depot -> 15 -> 7 -> 3 -> depot | total energy used = 43/85
+EV 4: depot 14 16 1 depot | energy 46  # Best found route for EV 4: depot -> 14 -> 16 -> 1 -> depot | total energy used = 46/85
+EV 5: depot 23 28 21 depot | energy 36  # Best found route for EV 5: depot -> 23 -> 28 -> 21 -> depot | total energy used = 36/85
+EV 6: depot 22 24 25 depot | energy 41  # Best found route for EV 6: depot -> 22 -> 24 -> 25 -> depot | total energy used = 41/85
+EV 7: depot 29 19 10 depot | energy 36  # Best found route for EV 7: depot -> 29 -> 19 -> 10 -> depot | total energy used = 36/85
+EV 8: depot 30 6 17 depot | energy 40  # Best found route for EV 8: depot -> 30 -> 6 -> 17 -> depot | total energy used = 40/85
+EV 9: depot 4 11 26 depot | energy 41  # Best found route for EV 9: depot -> 4 -> 11 -> 26 -> depot | total energy used = 41/85
+Fleet energy 404 battery excess 0  # Best found fleet summary: total energy across all 10 EVs = 404, battery limit excess = 0

@@ -1,0 +1,4 @@
+Initial  # Section header: initial feature subset
+Mask 01001010011000100101 | features 8 | validation 75.0% | all features 66.7%  # Initial 20-bit feature mask (1=selected), selected count, 1-NN validation accuracy vs all-features baseline
+Best found  # Section header: best found feature subset
+Mask 01001011000100100010 | features 7 | validation 91.7% | all features 66.7%  # Best found 20-bit feature mask (1=selected), selected count, 1-NN validation accuracy vs all-features baseline

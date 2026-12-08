@@ -1,0 +1,5 @@
+20 custom  # 20 ACO iterations in 'custom' scenario mode (multi-threshold Otsu segmentation of 4x4 grayscale image)
+8 10 12 18  # Image row 0 pixel intensities (0-255): 8 10 12 18
+9 20 87 94  # Image row 1 pixel intensities (0-255): 9 20 87 94
+91 99 106 205  # Image row 2 pixel intensities (0-255): 91 99 106 205
+210 219 227 235  # Image row 3 pixel intensities (0-255): 210 219 227 235

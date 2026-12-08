@@ -1,0 +1,6 @@
+20 custom  # 20 ACO iterations in 'custom' scenario mode (scheduling 6 subjects into 3 exam slots)
+1 1 0 0 0  # Conflict matrix row 0 (upper triangle for subject 0 vs subjects 1..5; 1=shared students)
+1 1 0 0  # Conflict matrix row 1 (upper triangle for subject 1 vs subjects 2..5; 1=shared students)
+1 1 0  # Conflict matrix row 2 (upper triangle for subject 2 vs subjects 3..5; 1=shared students)
+1 1  # Conflict matrix row 3 (upper triangle for subject 3 vs subjects 4..5; 1=shared students)
+1  # Conflict matrix row 4 (upper triangle for subject 4 vs subjects 5..5; 1=shared students)

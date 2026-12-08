@@ -1,0 +1,2 @@
+20 custom  # 20 PSO iterations in 'custom' scenario mode (placing 4 sensors on a 10x10 grid)
+3  # Common sensing radius = 3 grid units for all 4 sensors

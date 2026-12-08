@@ -1,0 +1,9 @@
+20 custom  # 20 PSO iterations in 'custom' scenario mode (6 products allocated across 3 machines)
+12 12 12  # Maximum operating time capacity for Machines 0, 1, 2: 12, 12, 12 time units
+2 3 4  # Hourly operating cost rate for Machines 0, 1, 2: 2, 3, 4
+2 3 4  # Product 0 processing durations on [Machine 0, Machine 1, Machine 2]: 2, 3, 4 units
+3 4 5  # Product 1 processing durations on [Machine 0, Machine 1, Machine 2]: 3, 4, 5 units
+4 5 2  # Product 2 processing durations on [Machine 0, Machine 1, Machine 2]: 4, 5, 2 units
+5 2 3  # Product 3 processing durations on [Machine 0, Machine 1, Machine 2]: 5, 2, 3 units
+2 3 4  # Product 4 processing durations on [Machine 0, Machine 1, Machine 2]: 2, 3, 4 units
+3 4 5  # Product 5 processing durations on [Machine 0, Machine 1, Machine 2]: 3, 4, 5 units

@@ -1,0 +1,2 @@
+20 custom  # 20 PSO iterations in 'custom' scenario mode (economic load dispatch across 5 generators)
+90  # Total electricity power demand to satisfy = 90 MW

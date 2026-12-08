@@ -1,0 +1,3 @@
+Route 0 1 2 4 6 7 9  # Optimal routing path found by ACO from source router 0 to destination router 9
+Cost + delay 19  # Combined objective score (Cost + Delay) = 19
+Cost 9 delay 10  # Individual path metrics: total transmission cost = 9, total delay = 10

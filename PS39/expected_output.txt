@@ -1,0 +1,14 @@
+Initial  # Section header: initial 5-generator power dispatch
+Generator 0: 6 MW  # Initial power output of Generator 0 = 6 MW
+Generator 1: 22 MW  # Initial power output of Generator 1 = 22 MW
+Generator 2: 25 MW  # Initial power output of Generator 2 = 25 MW
+Generator 3: 25 MW  # Initial power output of Generator 3 = 25 MW
+Generator 4: 12 MW  # Initial power output of Generator 4 = 12 MW
+Total 90 MW | cost 289.56  # Initial dispatch summary: total generated power = 90 MW, quadratic operating cost = 289.56
+Best found  # Section header: best found 5-generator power dispatch
+Generator 0: 22 MW  # Best found power output of Generator 0 = 22 MW
+Generator 1: 10 MW  # Best found power output of Generator 1 = 10 MW
+Generator 2: 17 MW  # Best found power output of Generator 2 = 17 MW
+Generator 3: 25 MW  # Best found power output of Generator 3 = 25 MW
+Generator 4: 16 MW  # Best found power output of Generator 4 = 16 MW
+Total 90 MW | cost 269.96  # Best found dispatch summary: total generated power = 90 MW, quadratic operating cost = 269.96

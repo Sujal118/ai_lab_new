@@ -1,0 +1,14 @@
+Initial  # Section header: initial municipal water pumping split
+Area 0 A 2 B 6 demand 8  # Initial flow for Area 0: Pipe A=2 units + Pipe B=6 units = 8 demand met
+Area 1 A 5 B 4 demand 9  # Initial flow for Area 1: Pipe A=5 units + Pipe B=4 units = 9 demand met
+Area 2 A 5 B 2 demand 7  # Initial flow for Area 2: Pipe A=5 units + Pipe B=2 units = 7 demand met
+Area 3 A 7 B 3 demand 10  # Initial flow for Area 3: Pipe A=7 units + Pipe B=3 units = 10 demand met
+Area 4 A 1 B 5 demand 6  # Initial flow for Area 4: Pipe A=1 units + Pipe B=5 units = 6 demand met
+Energy 252.60  # Initial total quadratic pumping energy cost = 252.60
+Best found  # Section header: best found municipal water pumping split
+Area 0 A 5 B 3 demand 8  # Best found flow for Area 0: Pipe A=5 units + Pipe B=3 units = 8 demand met
+Area 1 A 5 B 4 demand 9  # Best found flow for Area 1: Pipe A=5 units + Pipe B=4 units = 9 demand met
+Area 2 A 4 B 3 demand 7  # Best found flow for Area 2: Pipe A=4 units + Pipe B=3 units = 7 demand met
+Area 3 A 5 B 5 demand 10  # Best found flow for Area 3: Pipe A=5 units + Pipe B=5 units = 10 demand met
+Area 4 A 3 B 3 demand 6  # Best found flow for Area 4: Pipe A=3 units + Pipe B=3 units = 6 demand met
+Energy 212.00  # Best found total quadratic pumping energy cost = 212.00

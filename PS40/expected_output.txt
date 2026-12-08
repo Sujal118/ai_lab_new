@@ -1,0 +1,17 @@
+Initial  # Section header: initial product-to-machine allocation
+Product 0 machine 0  # Initial assignment: Product 0 -> Machine 0
+Product 1 machine 1  # Initial assignment: Product 1 -> Machine 1
+Product 2 machine 1  # Initial assignment: Product 2 -> Machine 1
+Product 3 machine 1  # Initial assignment: Product 3 -> Machine 1
+Product 4 machine 0  # Initial assignment: Product 4 -> Machine 0
+Product 5 machine 1  # Initial assignment: Product 5 -> Machine 1
+Cost 53 makespan 15 overtime 3  # Initial metrics: total cost=53, makespan=15, overtime beyond 12-unit cap=3
+Machine capacity exceeded: infeasible candidate  # Penalty notice: candidate exceeds 12-unit machine capacity limit and is infeasible
+Best found  # Section header: best found product-to-machine allocation
+Product 0 machine 0  # Best found assignment: Product 0 -> Machine 0
+Product 1 machine 0  # Best found assignment: Product 1 -> Machine 0
+Product 2 machine 2  # Best found assignment: Product 2 -> Machine 2
+Product 3 machine 1  # Best found assignment: Product 3 -> Machine 1
+Product 4 machine 0  # Best found assignment: Product 4 -> Machine 0
+Product 5 machine 0  # Best found assignment: Product 5 -> Machine 0
+Cost 34 makespan 10 overtime 0  # Best found metrics: total cost=34, makespan=10, overtime beyond 12-unit cap=0

@@ -1,0 +1,5 @@
+AI slot 1 room 1  # Timetable assignment: AI scheduled in Time Slot 1, Classroom 1 (no faculty/group/room clash)
+CN slot 2 room 1  # Timetable assignment: CN scheduled in Time Slot 2, Classroom 1 (no faculty/group/room clash)
+DBMS slot 2 room 2  # Timetable assignment: DBMS scheduled in Time Slot 2, Classroom 2 (no faculty/group/room clash)
+OS slot 1 room 2  # Timetable assignment: OS scheduled in Time Slot 1, Classroom 2 (no faculty/group/room clash)
+ML slot 1 room 3  # Timetable assignment: ML scheduled in Time Slot 1, Classroom 3 (no faculty/group/room clash)

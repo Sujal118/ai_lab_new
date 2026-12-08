@@ -1,0 +1,2 @@
+20 custom  # 20 PSO iterations in 'custom' scenario mode (pumped water allocation via Pipe A [cap 7] and Pipe B [cap 6])
+8 9 7 10 6  # Water demands for Residential Areas 0..4: 8, 9, 7, 10, 6 units

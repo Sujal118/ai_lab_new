@@ -1,0 +1,4 @@
+Initial  # Section header: initial neural network hyperparameter configuration
+LR 0.04 | layers 2 | neurons 3 | batch 2 | validation 75.0%  # Initial hyperparameters (learning rate, hidden layers, neurons/layer, batch size) and held-out validation accuracy
+Best found  # Section header: best found neural network hyperparameter configuration
+LR 0.16 | layers 2 | neurons 5 | batch 1 | validation 100.0%  # Best found hyperparameters (learning rate, hidden layers, neurons/layer, batch size) and held-out validation accuracy

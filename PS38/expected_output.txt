@@ -1,0 +1,4 @@
+Initial  # Section header: initial 4-sensor placement
+Sensors (2,4) (6,6) (1,5) (2,8) | covered 64/100 = 64%  # Initial coordinates of the 4 sensors on the 10x10 grid and resulting grid coverage percentage
+Best found  # Section header: best found 4-sensor placement
+Sensors (7,7) (2,2) (7,2) (2,7) | covered 100/100 = 100%  # Best found coordinates of the 4 sensors on the 10x10 grid and resulting grid coverage percentage

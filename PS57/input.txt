@@ -1,0 +1,3 @@
+20 custom  # 20 ACO iterations in 'custom' scenario mode (selecting telecom tower sites along a 20-cell corridor)
+2 3 4 5 2 3 4 5  # Installation costs for candidate tower sites 0..7: 2, 3, 4, 5, 2, 3, 4, 5
+3  # Common coverage radius = 3 corridor cells on each side of an active tower

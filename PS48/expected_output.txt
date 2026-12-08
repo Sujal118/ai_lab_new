@@ -1,0 +1,2 @@
+Route 0 1 2 4 6  # Minimum-time ambulance path found by ACO from hospital (0) to emergency site (6)
+Time (minutes) 7  # Total travel time along optimal path = 7 minutes

@@ -1,0 +1,17 @@
+Initial  # Section header: initial traffic signal green durations
+Signal 1 green 20 s  # Initial green phase duration for Signal 1 = 20 s (out of 60 s cycle)
+Signal 2 green 28 s  # Initial green phase duration for Signal 2 = 28 s (out of 60 s cycle)
+Signal 3 green 39 s  # Initial green phase duration for Signal 3 = 39 s (out of 60 s cycle)
+Signal 4 green 37 s  # Initial green phase duration for Signal 4 = 37 s (out of 60 s cycle)
+Average wait 8.459 s  # Initial volume-weighted average vehicle waiting time = 8.459 s
+  0 0.12182 ##########################################  # PSO iteration 0 convergence log: global best fitness = 0.12182
+  5 0.12989 #############################################  # PSO iteration 5 convergence log: global best fitness = 0.12989
+ 10 0.13072 #############################################  # PSO iteration 10 convergence log: global best fitness = 0.13072
+ 15 0.13080 #############################################  # PSO iteration 15 convergence log: global best fitness = 0.13080
+ 20 0.13080 #############################################  # PSO iteration 20 convergence log: global best fitness = 0.13080
+Best found  # Section header: best found traffic signal green durations
+Signal 1 green 44 s  # Best found green phase duration for Signal 1 = 44 s (out of 60 s cycle)
+Signal 2 green 18 s  # Best found green phase duration for Signal 2 = 18 s (out of 60 s cycle)
+Signal 3 green 36 s  # Best found green phase duration for Signal 3 = 36 s (out of 60 s cycle)
+Signal 4 green 24 s  # Best found green phase duration for Signal 4 = 24 s (out of 60 s cycle)
+Average wait 6.646 s  # Best found volume-weighted average vehicle waiting time = 6.646 s

@@ -1,0 +1,8 @@
+20 custom  # 20 ACO iterations in 'custom' scenario mode (reservoir 0 to all 6 residential areas (MST), 7x7 cost matrix)
+0 3 5 0 0 0 0  # Adjacency matrix row 0 (travel time / pipe cost from node 0 to nodes 0..6; 0=no direct link)
+3 0 1 3 0 0 0  # Adjacency matrix row 1 (travel time / pipe cost from node 1 to nodes 0..6; 0=no direct link)
+5 1 0 4 1 0 0  # Adjacency matrix row 2 (travel time / pipe cost from node 2 to nodes 0..6; 0=no direct link)
+0 3 4 0 2 4 0  # Adjacency matrix row 3 (travel time / pipe cost from node 3 to nodes 0..6; 0=no direct link)
+0 0 1 2 0 5 2  # Adjacency matrix row 4 (travel time / pipe cost from node 4 to nodes 0..6; 0=no direct link)
+0 0 0 4 5 0 3  # Adjacency matrix row 5 (travel time / pipe cost from node 5 to nodes 0..6; 0=no direct link)
+0 0 0 0 2 3 0  # Adjacency matrix row 6 (travel time / pipe cost from node 6 to nodes 0..6; 0=no direct link)

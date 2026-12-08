@@ -1,0 +1,1 @@
+Mask 10001101010100001100 | features 8 | validation 91.7% | all features 66.7%  # ACO best 20-bit feature subset mask (8 features selected), 91.7% validation accuracy vs 66.7% with all features
