@@ -1,0 +1,5 @@
+AI day 1 slot 1  # Valid CSP assignment for AI: scheduled on Day 1, Slot 1 with zero student clashes
+CN day 1 slot 2  # Valid CSP assignment for CN: scheduled on Day 1, Slot 2 with zero student clashes
+DBMS day 1 slot 1  # Valid CSP assignment for DBMS: scheduled on Day 1, Slot 1 with zero student clashes
+OS day 1 slot 1  # Valid CSP assignment for OS: scheduled on Day 1, Slot 1 with zero student clashes
+ML day 1 slot 2  # Valid CSP assignment for ML: scheduled on Day 1, Slot 2 with zero student clashes

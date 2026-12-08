@@ -1,0 +1,3 @@
+20 custom  # 20 GA generations in 'custom' scenario mode
+2 5 8 4 7 1 6 3  # Skill levels (1-10) for Employees 0..7: 2, 5, 8, 4, 7, 1, 6, 3
+4 8 6 1 2 3 7 5  # Skill requirements (1-10) for Tasks 0..7: 4, 8, 6, 1, 2, 3, 7, 5

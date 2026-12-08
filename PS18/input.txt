@@ -1,0 +1,6 @@
+2 3  # 2 flights and 3 crew members
+1 3 1  # Flight 0: interval [1, 3), required qualification mask = 1
+3 5 1  # Flight 1: interval [3, 5), required qualification mask = 1
+0 1 0 8 5  # Crew 0: role=0 (Pilot), qual_mask=1, available [0, 8), max duty hours=5
+1 1 0 8 2  # Crew 1: role=1 (Cabin), qual_mask=1, available [0, 8), max duty hours=2
+1 1 0 8 5  # Crew 2: role=1 (Cabin), qual_mask=1, available [0, 8), max duty hours=5

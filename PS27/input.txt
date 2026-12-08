@@ -1,0 +1,7 @@
+20 custom  # 20 GA generations in 'custom' scenario mode (5 products scheduled on 3 machines)
+0 1 0  # Initial release times for Machines 0, 1, 2: 0, 1, 0
+0 1 1 2 2 3  # Product 0 operation sequence: (Machine 0, dur 1) -> (Machine 1, dur 2) -> (Machine 2, dur 3)
+1 3 2 4 0 5  # Product 1 operation sequence: (Machine 1, dur 3) -> (Machine 2, dur 4) -> (Machine 0, dur 5)
+2 5 0 1 1 2  # Product 2 operation sequence: (Machine 2, dur 5) -> (Machine 0, dur 1) -> (Machine 1, dur 2)
+0 2 1 3 2 4  # Product 3 operation sequence: (Machine 0, dur 2) -> (Machine 1, dur 3) -> (Machine 2, dur 4)
+1 4 2 5 0 1  # Product 4 operation sequence: (Machine 1, dur 4) -> (Machine 2, dur 5) -> (Machine 0, dur 1)

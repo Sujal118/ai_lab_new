@@ -1,0 +1,9 @@
+Initial  # Section header: best route in generation 0 before GA evolution
+Depot 0 6 9 1 7 2 5 10 4 8 3 0 | distance 67  # Initial random closed delivery tour starting/ending at depot 0 and its total rounded Euclidean distance
+  0 0.02041 ################################  # Generation 0 convergence log: best fitness=0.02041 (visualized by bar length)
+  5 0.02500 ########################################  # Generation 5 convergence log: best fitness=0.02500 (visualized by bar length)
+ 10 0.02778 ############################################  # Generation 10 convergence log: best fitness=0.02778 (visualized by bar length)
+ 15 0.02778 ############################################  # Generation 15 convergence log: best fitness=0.02778 (visualized by bar length)
+ 20 0.02857 #############################################  # Generation 20 convergence log: best fitness=0.02857 (visualized by bar length)
+Best found  # Section header: best route found after 20 GA generations
+Depot 0 1 10 4 3 2 6 5 7 8 9 0 | distance 34  # Optimized closed delivery tour starting/ending at depot 0 and its total rounded Euclidean distance

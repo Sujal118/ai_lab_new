@@ -1,0 +1,11 @@
+2 2 2 2 2  # Carrying capacities for Vehicles 0..4: each vehicle has capacity 2
+1 0 2  # Delivery location 0: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 1: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 2: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 3: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 4: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 5: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 6: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 7: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 8: package load=1, allowed time window=[0, 2]
+1 0 2  # Delivery location 9: package load=1, allowed time window=[0, 2]

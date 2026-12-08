@@ -1,0 +1,24 @@
+Initial  # Section header: initial 10-subject exam timetable
+Subject 0 day 2 slot 1  # Initial schedule: Subject 0 placed on Day 2, Slot 1
+Subject 1 day 5 slot 1  # Initial schedule: Subject 1 placed on Day 5, Slot 1
+Subject 2 day 3 slot 1  # Initial schedule: Subject 2 placed on Day 3, Slot 1
+Subject 3 day 2 slot 2  # Initial schedule: Subject 3 placed on Day 2, Slot 2
+Subject 4 day 4 slot 2  # Initial schedule: Subject 4 placed on Day 4, Slot 2
+Subject 5 day 2 slot 2  # Initial schedule: Subject 5 placed on Day 2, Slot 2
+Subject 6 day 4 slot 2  # Initial schedule: Subject 6 placed on Day 4, Slot 2
+Subject 7 day 2 slot 1  # Initial schedule: Subject 7 placed on Day 2, Slot 1
+Subject 8 day 1 slot 3  # Initial schedule: Subject 8 placed on Day 1, Slot 3
+Subject 9 day 3 slot 3  # Initial schedule: Subject 9 placed on Day 3, Slot 3
+Conflicts 0 fitness 0.20000  # Initial evaluation: 0 shared-student conflicts, balance-adjusted fitness = 0.20000
+Best found  # Section header: best found 10-subject exam timetable
+Subject 0 day 1 slot 3  # Best found schedule: Subject 0 placed on Day 1, Slot 3
+Subject 1 day 2 slot 1  # Best found schedule: Subject 1 placed on Day 2, Slot 1
+Subject 2 day 5 slot 3  # Best found schedule: Subject 2 placed on Day 5, Slot 3
+Subject 3 day 4 slot 3  # Best found schedule: Subject 3 placed on Day 4, Slot 3
+Subject 4 day 5 slot 3  # Best found schedule: Subject 4 placed on Day 5, Slot 3
+Subject 5 day 3 slot 1  # Best found schedule: Subject 5 placed on Day 3, Slot 1
+Subject 6 day 1 slot 3  # Best found schedule: Subject 6 placed on Day 1, Slot 3
+Subject 7 day 4 slot 2  # Best found schedule: Subject 7 placed on Day 4, Slot 2
+Subject 8 day 2 slot 3  # Best found schedule: Subject 8 placed on Day 2, Slot 3
+Subject 9 day 3 slot 3  # Best found schedule: Subject 9 placed on Day 3, Slot 3
+Conflicts 0 fitness 1.00000  # Best found evaluation: 0 shared-student conflicts, balance-adjusted fitness = 1.00000

@@ -1,0 +1,1 @@
+1 1 1 2 2 3 4 4  # Sequence of human player X's column choices (1-4) on the 4x4 Connect-3 board (AI O responds via Minimax after each move)

@@ -1,0 +1,1 @@
+0  # Initial milestone bitmask = 0 (no admission steps completed yet; bits: 1=registered, 2=examined, 4=bed allocated, 8=confirmed)

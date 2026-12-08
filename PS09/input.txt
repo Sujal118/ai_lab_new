@@ -1,0 +1,1 @@
+0  # Initial milestone bitmask = 0 (no milestones completed yet; robot and package start at Storage Area A)

@@ -1,0 +1,1 @@
+0  # Completed tasks bitmask = 0 (no symposium tasks done yet; planner works backward from final event readiness)

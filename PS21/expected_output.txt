@@ -1,0 +1,2 @@
+Project 0 students 0 1  # CSP group formation: Project 0 assigned disjoint student team {0, 1} covering all required skills
+Project 1 students 2  # CSP group formation: Project 1 assigned disjoint student team {2} covering all required skills

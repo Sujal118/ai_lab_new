@@ -1,0 +1,5 @@
+Register patient  # Planned action step 1 popped and executed from the goal stack
+Perform examination  # Planned action step 2 popped and executed from the goal stack
+Allocate bed  # Planned action step 3 popped and executed from the goal stack
+Confirm admission  # Planned action step 4 popped and executed from the goal stack
+Goal achieved  # All goal predicates satisfied; Goal Stack Planning complete

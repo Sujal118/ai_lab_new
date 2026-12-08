@@ -1,0 +1,4 @@
+3  # Number of subject pairs with shared students = 3 (subjects: 0=AI, 1=CN, 2=DBMS, 3=OS, 4=ML; 3 days x 4 slots)
+0 1  # Conflict pair 1: AI (0) and CN (1) share students and cannot clash
+1 2  # Conflict pair 2: CN (1) and DBMS (2) share students and cannot clash
+3 4  # Conflict pair 3: OS (3) and ML (4) share students and cannot clash

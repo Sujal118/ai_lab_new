@@ -1,0 +1,7 @@
+State 0 Red  # CSP map coloring assignment: State 0 is colored Red (differs from all adjacent neighbors)
+State 1 Green  # CSP map coloring assignment: State 1 is colored Green (differs from all adjacent neighbors)
+State 2 Blue  # CSP map coloring assignment: State 2 is colored Blue (differs from all adjacent neighbors)
+State 3 Red  # CSP map coloring assignment: State 3 is colored Red (differs from all adjacent neighbors)
+State 4 Green  # CSP map coloring assignment: State 4 is colored Green (differs from all adjacent neighbors)
+State 5 Red  # CSP map coloring assignment: State 5 is colored Red (differs from all adjacent neighbors)
+State 6 Green  # CSP map coloring assignment: State 6 is colored Green (differs from all adjacent neighbors)

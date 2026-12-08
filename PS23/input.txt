@@ -1,0 +1,12 @@
+20 custom  # 20 GA generations in 'custom' scenario mode
+0 0  # Warehouse (depot 0) coordinates: x=0, y=0
+1 4  # Customer 1 coordinates: x=1, y=4
+4 7  # Customer 2 coordinates: x=4, y=7
+6 6  # Customer 3 coordinates: x=6, y=6
+8 7  # Customer 4 coordinates: x=8, y=7
+9 3  # Customer 5 coordinates: x=9, y=3
+8 1  # Customer 6 coordinates: x=8, y=1
+5 2  # Customer 7 coordinates: x=5, y=2
+3 1  # Customer 8 coordinates: x=3, y=1
+1 2  # Customer 9 coordinates: x=1, y=2
+2 5  # Customer 10 coordinates: x=2, y=5

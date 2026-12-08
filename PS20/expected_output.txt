@@ -1,0 +1,10 @@
+Delivery 0 vehicle 0 time 0  # CSP delivery plan: Location 0 served by Vehicle 0 at time step 0
+Delivery 1 vehicle 0 time 1  # CSP delivery plan: Location 1 served by Vehicle 0 at time step 1
+Delivery 2 vehicle 1 time 0  # CSP delivery plan: Location 2 served by Vehicle 1 at time step 0
+Delivery 3 vehicle 1 time 1  # CSP delivery plan: Location 3 served by Vehicle 1 at time step 1
+Delivery 4 vehicle 2 time 0  # CSP delivery plan: Location 4 served by Vehicle 2 at time step 0
+Delivery 5 vehicle 2 time 1  # CSP delivery plan: Location 5 served by Vehicle 2 at time step 1
+Delivery 6 vehicle 3 time 0  # CSP delivery plan: Location 6 served by Vehicle 3 at time step 0
+Delivery 7 vehicle 3 time 1  # CSP delivery plan: Location 7 served by Vehicle 3 at time step 1
+Delivery 8 vehicle 4 time 0  # CSP delivery plan: Location 8 served by Vehicle 4 at time step 0
+Delivery 9 vehicle 4 time 1  # CSP delivery plan: Location 9 served by Vehicle 4 at time step 1

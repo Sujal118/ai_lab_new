@@ -1,0 +1,5 @@
+Switch lights ON  # Planned action step 1 popped and executed from the goal stack
+Switch AC ON  # Planned action step 2 popped and executed from the goal stack
+Unlock main door  # Planned action step 3 popped and executed from the goal stack
+Open curtains  # Planned action step 4 popped and executed from the goal stack
+Goal achieved  # All goal predicates satisfied; Goal Stack Planning complete

@@ -1,0 +1,3 @@
+4  # Number of hospital employees = 4
+1 1 1  # Minimum required staff per shift: Morning=1, Afternoon=1, Night=1
+3 1 6 4  # Availability bitmasks for Employees 1..4 (1=Morning, 2=Afternoon, 4=Night): Emp1=3(M|A), Emp2=1(M), Emp3=6(A|N), Emp4=4(N)

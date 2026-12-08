@@ -1,0 +1,4 @@
+.Q..  # 4-Queens board row 0: Queen ('Q') placed at column 1 without attacking any other queen
+...Q  # 4-Queens board row 1: Queen ('Q') placed at column 3 without attacking any other queen
+Q...  # 4-Queens board row 2: Queen ('Q') placed at column 0 without attacking any other queen
+..Q.  # 4-Queens board row 3: Queen ('Q') placed at column 2 without attacking any other queen

@@ -1,0 +1,5 @@
+Select 0 | OPEN 1(3.0) 2(3.0) | CLOSED 0  # A* expands node 0 (lowest f-score); frontier nodes with f(n)=g(n)+h(n): 1(3.0) 2(3.0); visited set CLOSED = {0}
+Select 1 | OPEN 2(3.0) 3(4.0) | CLOSED 0 1  # A* expands node 1 (lowest f-score); frontier nodes with f(n)=g(n)+h(n): 2(3.0) 3(4.0); visited set CLOSED = {0 1}
+Select 2 | OPEN 3(4.0) | CLOSED 0 1 2  # A* expands node 2 (lowest f-score); frontier nodes with f(n)=g(n)+h(n): 3(4.0); visited set CLOSED = {0 1 2}
+Select 3 | OPEN | CLOSED 0 1 2 3  # A* expands node 3 (lowest f-score); frontier is empty (goal reached); visited set CLOSED = {0 1 2 3}
+Path 0 1 3 | cost 4  # Optimal shortest path reconstructed from start to goal and its total minimum travel cost

@@ -1,0 +1,8 @@
+Book venue -> Distribute invitations  # Causal/ordering constraint: 'Book venue' must complete before 'Distribute invitations' can start
+Confirm speaker -> Distribute invitations  # Causal/ordering constraint: 'Confirm speaker' must complete before 'Distribute invitations' can start
+Distribute invitations -> Prepare event  # Causal/ordering constraint: 'Distribute invitations' must complete before 'Prepare event' can start
+Book venue -> Install equipment  # Causal/ordering constraint: 'Book venue' must complete before 'Install equipment' can start
+Install equipment -> Prepare event  # Causal/ordering constraint: 'Install equipment' must complete before 'Prepare event' can start
+Ready together: [Book venue] [Confirm speaker]  # Parallel execution layer: listed tasks have all preconditions met and can run concurrently
+Ready together: [Distribute invitations] [Install equipment]  # Parallel execution layer: listed tasks have all preconditions met and can run concurrently
+Ready together: [Prepare event]  # Parallel execution layer: listed tasks have all preconditions met and can run concurrently

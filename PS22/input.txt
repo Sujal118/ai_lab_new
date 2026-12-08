@@ -1,0 +1,1 @@
+4  # Board size N = 4 (place 4 queens on a 4x4 chessboard with no shared row, column, or diagonal)

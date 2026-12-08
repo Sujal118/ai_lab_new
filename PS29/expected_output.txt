@@ -1,0 +1,12 @@
+Initial  # Section header: initial traffic signal green durations
+Signal 1 green 19 s  # Initial green phase duration for Signal 1 = 19 s (out of 60 s cycle)
+Signal 2 green 43 s  # Initial green phase duration for Signal 2 = 43 s (out of 60 s cycle)
+Signal 3 green 28 s  # Initial green phase duration for Signal 3 = 28 s (out of 60 s cycle)
+Signal 4 green 22 s  # Initial green phase duration for Signal 4 = 22 s (out of 60 s cycle)
+Average wait 9.411 s  # Initial volume-weighted average vehicle waiting time = 9.411 s
+Best found  # Section header: best found traffic signal green durations
+Signal 1 green 43 s  # Best found green phase duration for Signal 1 = 43 s (out of 60 s cycle)
+Signal 2 green 23 s  # Best found green phase duration for Signal 2 = 23 s (out of 60 s cycle)
+Signal 3 green 37 s  # Best found green phase duration for Signal 3 = 37 s (out of 60 s cycle)
+Signal 4 green 22 s  # Best found green phase duration for Signal 4 = 22 s (out of 60 s cycle)
+Average wait 6.707 s  # Best found volume-weighted average vehicle waiting time = 6.707 s

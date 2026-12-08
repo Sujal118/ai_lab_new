@@ -1,0 +1,6 @@
+4 4 0 3  # n=4 locations, m=4 roads, start=0, goal=3
+2 1 2 0  # Heuristic straight-line lower-bound estimates h(0..3) to goal 3: h(0)=2, h(1)=1, h(2)=2, h(3)=0
+0 1 2  # Road 1: bidirectional edge between node 0 and node 1 with distance/cost 2
+0 2 1  # Road 2: bidirectional edge between node 0 and node 2 with distance/cost 1
+1 3 2  # Road 3: bidirectional edge between node 1 and node 3 with distance/cost 2
+2 3 5  # Road 4: bidirectional edge between node 2 and node 3 with distance/cost 5

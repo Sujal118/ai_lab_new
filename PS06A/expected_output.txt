@@ -1,0 +1,11 @@
+OPEN (0,1) (1,0) | CLOSED (0,0)  # A* iteration trace: frontier OPEN=(0,1) (1,0); expanded CLOSED=(0,0)
+OPEN (0,2) (1,0) | CLOSED (0,0) (0,1)  # A* iteration trace: frontier OPEN=(0,2) (1,0); expanded CLOSED=(0,0) (0,1)
+OPEN (0,3) (1,0) | CLOSED (0,0) (0,1) (0,2)  # A* iteration trace: frontier OPEN=(0,3) (1,0); expanded CLOSED=(0,0) (0,1) (0,2)
+OPEN (1,0) | CLOSED (0,0) (0,1) (0,2) (0,3)  # A* iteration trace: frontier OPEN=(1,0); expanded CLOSED=(0,0) (0,1) (0,2) (0,3)
+S**G11  # Solved warehouse grid row 0 ('*' marks the optimal collision-free path from S to G)
+011111  # Solved warehouse grid row 1 ('*' marks the optimal collision-free path from S to G)
+000011  # Solved warehouse grid row 2 ('*' marks the optimal collision-free path from S to G)
+111011  # Solved warehouse grid row 3 ('*' marks the optimal collision-free path from S to G)
+111011  # Solved warehouse grid row 4 ('*' marks the optimal collision-free path from S to G)
+111000  # Solved warehouse grid row 5 ('*' marks the optimal collision-free path from S to G)
+Moves 3  # Total number of grid steps taken from S to G = 3

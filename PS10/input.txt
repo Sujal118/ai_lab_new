@@ -1,0 +1,1 @@
+0  # Initial milestone bitmask = 0 (all 4 devices/states start OFF/locked/closed; bits: 1=lights, 2=AC, 4=door, 8=curtains)

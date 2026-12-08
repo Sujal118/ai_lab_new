@@ -1,0 +1,4 @@
+Pick package at A  # Planned action step 1 popped and executed from the goal stack
+Carry package to loading area  # Planned action step 2 popped and executed from the goal stack
+Place package on vehicle  # Planned action step 3 popped and executed from the goal stack
+Goal achieved  # All goal predicates satisfied; Goal Stack Planning complete

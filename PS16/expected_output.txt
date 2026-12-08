@@ -1,0 +1,4 @@
+Employee 1 morning  # CSP shift assignment: Employee 1 assigned to morning shift (satisfies availability & min staffing)
+Employee 2 morning  # CSP shift assignment: Employee 2 assigned to morning shift (satisfies availability & min staffing)
+Employee 3 afternoon  # CSP shift assignment: Employee 3 assigned to afternoon shift (satisfies availability & min staffing)
+Employee 4 night  # CSP shift assignment: Employee 4 assigned to night shift (satisfies availability & min staffing)

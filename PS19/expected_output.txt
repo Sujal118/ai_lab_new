@@ -1,0 +1,4 @@
+Job 0 machine 0 [0,2)  # CSP schedule: Job 0 runs on Machine 0 during time interval [0,2)
+Job 0 machine 1 [2,5)  # CSP schedule: Job 0 runs on Machine 1 during time interval [2,5)
+Job 1 machine 1 [0,2)  # CSP schedule: Job 1 runs on Machine 1 during time interval [0,2)
+Job 1 machine 0 [2,3)  # CSP schedule: Job 1 runs on Machine 0 during time interval [2,3)

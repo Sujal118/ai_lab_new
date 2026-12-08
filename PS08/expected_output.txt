@@ -1,0 +1,4 @@
+Select 0 | OPEN 1(1.0) 2(2.0) | CLOSED 0  # Greedy Best-First expands node 0 (lowest heuristic h(n)); OPEN=1(1.0) 2(2.0); CLOSED={0}
+Select 1 | OPEN 2(2.0) 3(0.0) | CLOSED 0 1  # Greedy Best-First expands node 1 (lowest heuristic h(n)); OPEN=2(2.0) 3(0.0); CLOSED={0 1}
+Select 3 | OPEN 2(2.0) | CLOSED 0 1 3  # Greedy Best-First expands node 3 (lowest heuristic h(n)); OPEN=2(2.0); CLOSED={0 1 3}
+Path 0 1 3 | cost 4  # Final route found by Greedy Best-First Search and its cumulative road distance

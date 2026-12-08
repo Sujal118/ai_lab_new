@@ -1,0 +1,1 @@
+No valid allocation  # CSP backtracking proves no valid assignment exists (6 simultaneous courses cannot fit into 5 rooms uniquely)

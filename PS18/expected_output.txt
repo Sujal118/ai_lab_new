@@ -1,0 +1,2 @@
+Flight 0 pilot 0 cabin 1  # CSP crew assignment for Flight 0: Pilot 0 and Cabin Crew 1 assigned within duty/qual limits
+Flight 1 pilot 0 cabin 2  # CSP crew assignment for Flight 1: Pilot 0 and Cabin Crew 2 assigned within duty/qual limits
